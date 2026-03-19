@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nike UK - Just Do It</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background-color: #111;
+      color: white;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: black;
+    }
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 2px;
+    }
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .hero {
+      height: 90vh;
+      background: url('https://images.unsplash.com/photo-1528701800489-20be9c3c0b22') no-repeat center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+    .btn {
+      padding: 15px 30px;
+      background: white;
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 30px;
+    }
+    .section {
+      padding: 60px 40px;
+      text-align: center;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background: black;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>NIKE UK</h1>
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#produits">Produits</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>JUST DO IT</h2>
+  <p>Découvrez la nouvelle collection Nike UK</p>
+  <a href="#produits" class="btn">Voir les produits</a>
+</section>
+
+<section id="produits" class="section">
+  <h2>Nos Produits</h2>
+  <div class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="Chaussures Nike">
+      <h3>Air Max</h3>
+      <p>Confort et performance.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552" alt="Nike Running">
+      <h3>Running</h3>
+      <p>Pour vos meilleures performances.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1526178613658-3f1622045557" alt="Nike Sportwear">
+      <h3>Sportwear</h3>
+      <p>Style et confort au quotidien.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>Email : contact@nikeuk.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Nike UK - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
